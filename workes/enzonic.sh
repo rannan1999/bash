@@ -9,7 +9,7 @@ export NEZHA_KEY=${NEZHA_KEY:-'l738hmmaVHgegs51jd'}
 export NAME=${NAME:-'MJJ'}
 
 # Custom HY2 port
-export HY_PORT=${HY_PORT:-'25580'}
+export HY_PORT=${HY_PORT:-'25869'}
 
 # ==================== DOWNLOAD FUNCTION (silent) ====================
 download_file() {
